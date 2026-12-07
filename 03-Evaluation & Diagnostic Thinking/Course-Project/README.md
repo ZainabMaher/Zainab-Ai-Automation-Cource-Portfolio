@@ -27,8 +27,9 @@
 11. [Testing](#-testing)
 12. [What I Learned](#-what-i-learned)
 13. [Future Improvements](#-future-improvements)
-14. [Project Links](#-project-links)
-15. [Author](#-author)
+14. [Screenshots](#️-screenshots)
+15. [Project Links](#-project-links)
+16. [Author](#-author)
 
 ---
 
@@ -314,6 +315,22 @@ If I continued developing this project, I would:
 - [ ] Add AI output evaluation: check generated plans for clarity, completeness, and realism.
 - [ ] Connect the app to external automation platforms.
 - [ ] Study turning it into a Progressive Web App (PWA).
+
+---
+
+## 🖼️ Screenshots
+
+**Landing page**
+
+<img width="1228" height="673" alt="TaskBridge landing page" src="https://github.com/user-attachments/assets/253000ce-293c-4a81-b861-841ab5d4b516" />
+
+**My Plans (no plans yet)**
+
+<img width="1067" height="496" alt="TaskBridge My Plans page" src="https://github.com/user-attachments/assets/1e9b8791-29e9-42ac-848e-6898d0a0f93c" />
+
+**Plan details (example plan: Landing page for Flowers Store)**
+
+<img width="981" height="524" alt="TaskBridge plan details page" src="https://github.com/user-attachments/assets/2e9ac088-b5eb-4464-a41d-8f80182b4751" />
 
 ---
 
