@@ -36,27 +36,23 @@
 
 ### 01 — Guided Project
 
-**Project:** [Course Project Name]
+**TaskBridge: Work Planning Web Application**
 
-أختبر حلًا عمليًا باستخدام حالات اختبار محددة، وأوثق النتائج وأحدد جوانب التحسين.
+- **System Under Test:** A web app that turns unclear work requests and goals into tasks, priorities and progress tracking.
+- **Testing Focus:** Whether the planning flow and AI output behave as expected.
+- **Tools:** Lovable, Supabase
 
-- **System Under Test:** [النظام الذي يجري اختباره]
-- **Testing Focus:** [ما الذي أختبره]
-- **Tools:** [الأدوات المستخدمة]
-
-[Explore the Project](./course-project/)
+[Explore the Project](./Course-Project/)
 
 ### 02 — Independent Project
 
-**Project:** [Independent Project Name]
+**Concept Atlas**
 
-أطبق منهجية الاختبار على حل مستقل، وأوثق حالات النجاح والفشل والتحسينات التي أجريتها.
+- **System Under Test:** An interactive workspace for free-form idea maps with connected entities (ideas, books, people, projects).
+- **Testing Focus:** Whether the map works correctly and the results can be proven with evidence.
+- **Tools:** Lovable, Supabase
 
-- **System Under Test:** [النظام]
-- **Testing Focus:** [محور الاختبار]
-- **Tools:** [الأدوات المستخدمة]
-
-[Explore the Project](./independent-project/)
+[Explore the Project](./Independent-Project/) · [Live app](https://visual-style-snapshot.lovable.app)
 
 ---
 
@@ -81,20 +77,20 @@
 
 ## 📈 Capability Progress
 
-- [ ] تحديد نطاق الاختبار.
-- [ ] إعداد Test Cases.
-- [ ] تحديد Expected Results.
-- [ ] توثيق Actual Results.
-- [ ] اختبار الحالات غير المعتادة.
-- [ ] تحليل الأخطاء.
-- [ ] توثيق التحسينات ونتائج إعادة الاختبار.
+- [x] تحديد نطاق الاختبار.
+- [x] إعداد Test Cases.
+- [x] تحديد Expected Results.
+- [x] توثيق Actual Results.
+- [x] اختبار الحالات غير المعتادة.
+- [x] تحليل الأخطاء.
+- [x] توثيق التحسينات ونتائج إعادة الاختبار.
 
 ---
 
 ## 🔗 Related Projects
 
-- [Guided Project](./course-project/)
-- [Independent Project](./independent-project/)
+- [Guided Project](./Course-Project/)
+- [Independent Project](./Independent-Project/)
 
 ---
 
