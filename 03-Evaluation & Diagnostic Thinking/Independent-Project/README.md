@@ -229,6 +229,24 @@ Interactive Canvas / High-Resolution PNG / Portable JSON Export
 
 ---
 
+### Screenshots of the latest version
+
+Taken from the live app: https://screenshot-to-spark-5525.lovable.app (example map: "Freedom and Responsibility").
+
+**Canvas: concepts connected by named relationships**
+
+<img width="1280" height="720" alt="Concept Atlas canvas" src="https://github.com/user-attachments/assets/92b98286-8160-4d10-bcee-b4c2741b0829" />
+
+**"Test yourself" mode: cards with questions generated from the map's nodes and relationships only**
+
+<img width="1280" height="720" alt="Concept Atlas test yourself" src="https://github.com/user-attachments/assets/6377f0d4-16a1-4e94-9eb3-3fc2437fdd82" />
+
+**Presentation view: the map shown one node at a time**
+
+<img width="1280" height="720" alt="Concept Atlas presentation view" src="https://github.com/user-attachments/assets/6330e97c-6a0d-4fcb-bddc-f81241d7e9e2" />
+
+---
+
 ## ⚠️ Challenges & Failures
 
 **What didn't work as expected?**
@@ -268,6 +286,7 @@ If I continued developing this project, I would:
 | | |
 |---|---|
 | **Live Demo** | [Open the app](https://visual-style-snapshot.lovable.app) |
+| **Latest live version** | [Open the app](https://screenshot-to-spark-5525.lovable.app) |
 | **Workflow** | [View workflow](Screenshots/workflow.png) |
 | **Repository** | [GitHub repo](https://github.com/ZainabMaher/visual-style-snapshot) |
 ---
