@@ -35,7 +35,9 @@ An assistant that answers questions from a defined knowledge base instead of gue
 
 ### 02 — Independent Project
 
-In progress. It will be added here when it is documented.
+**Concept Atlas** (latest version of my visual thinking app). It does not yet include a Dify knowledge base, see the README for the honest gaps.
+
+[Read the project README](./Independent-Project/) · [Live app](https://screenshot-to-spark-5525.lovable.app)
 
 ---
 
