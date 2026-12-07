@@ -1,50 +1,67 @@
-# U4 — GROUND ITS KNOWLEDGE
+U4 — GROUND ITS KNOWLEDGE
+Grounding Thinking
+A useful AI response is not enough. It should be supported by relevant, trustworthy information.
 
-## Grounding Thinking
+In this unit, I move from evaluating whether a solution works to examining what its answers are based on.
 
-> A confident answer is not always a correct answer. Good AI answers come from relevant evidence.
+I explore how to connect AI-generated responses to reliable sources, retrieve relevant context, recognize unsupported claims, and manage situations where the available knowledge is incomplete.
 
-In this unit I moved from asking "does it work?" to asking "what are the answers based on?". I learned how to connect AI answers to reliable sources, choose the right context, and handle questions the knowledge source cannot answer.
+The goal is to build solutions that do not simply sound convincing, but provide answers grounded in verifiable information.
 
----
+🎯 Capability
+Grounding Thinking
 
-## Capability
+The ability to design and assess AI systems that use relevant knowledge sources, maintain a clear connection between evidence and generated answers, and acknowledge uncertainty when supporting information is unavailable.
 
-**Grounding Thinking:** designing AI systems that use a defined knowledge source, keep a clear link between evidence and answers, and admit uncertainty when the evidence is missing.
+🧠 What I Learned
+Knowledge Sources: Identify appropriate information sources and assess their relevance and reliability.
+Retrieval-Augmented Generation (RAG): Understand how retrieved context can support AI-generated responses.
+Context Selection: Provide the model with information that is relevant to the user's question.
+Grounded Responses: Check whether an answer is supported by the available source material.
+Hallucination Awareness: Recognize answers that introduce claims not supported by the evidence.
+Knowledge Gaps: Handle questions that cannot be answered confidently from the available information.
+Traceability: Keep the relationship between source content and generated outputs clear enough to review.
+🛠️ Projects
+01 — Guided Project
+Project: Course Project — Grounding Thinking
 
-## What I learned
+In this guided project, I explore how grounding techniques can improve the reliability of an AI solution. I focus on identifying suitable knowledge, connecting relevant context to user questions, and assessing whether responses stay within the available evidence.
 
-- **Knowledge sources:** choosing information that is relevant and reliable
-- **RAG:** using retrieved context to support AI answers
-- **Context selection:** giving the model only what the question needs
-- **Grounded answers:** checking that an answer is supported by the source
-- **Hallucination awareness:** spotting claims the source does not support
-- **Knowledge gaps:** handling questions the source cannot answer
+System Under Study: The AI solution developed as part of the course project.
+Grounding Focus: Source relevance, context selection, and evidence-supported responses.
+Methods: Knowledge-source review, retrieval analysis, and grounded-answer evaluation.
+Explore the Guided Project
 
----
+02 — Independent Project
+Project: Independent Project — Knowledge Grounding
 
-## Projects
+In this independent project, I apply grounding principles to a separate solution. I focus on choosing relevant information, reducing unsupported answers, and defining appropriate behavior when the knowledge base does not contain enough evidence.
 
-### 01 — Guided Project
+System Under Study: The AI solution developed for the independent project.
+Grounding Focus: Reliable information use, unsupported-claim detection, and knowledge-gap handling.
+Methods: Context evaluation, answer verification, and iterative improvement.
+Explore the Independent Project
 
-**AI Knowledge Assistant**
+🔍 Engineering Focus
+What information should the system rely on when answering a question?
+How can I determine whether a knowledge source is relevant and trustworthy?
+How does the system select the context needed for a specific request?
+Can each important claim in the response be supported by the available evidence?
+What should the system do when the source material is missing, incomplete, or conflicting?
+How can I evaluate whether grounding changes improve response reliability?
+📌 Key Takeaway
+A confident answer is not necessarily a correct answer. Reliable AI systems need relevant evidence and a clear way to handle uncertainty.
 
-An assistant that answers questions from a defined knowledge base instead of guessing.
+Grounding helps shift AI development from generating plausible responses to producing answers that can be checked against known information.
 
-[Open the assistant](https://udify.app/chat/qMkPOOzbJdKz8VMC)
-
-### 02 — Independent Project
-
-**Concept Atlas** (latest version of my visual thinking app). It does not yet include a Dify knowledge base, see the README for the honest gaps.
-
-[Read the project README](./Independent-Project/) · [Live app](https://screenshot-to-spark-5525.lovable.app)
-
----
-
-## Key takeaway
-
-**Reliable AI systems need relevant evidence and a clear way to handle uncertainty.**
-
----
-
-**Next:** U5 — CONTROL ITS AGENCY
+📈 Capability Progress
+ Identify the system's knowledge needs.
+ Select and assess relevant knowledge sources.
+ Define how the system retrieves or receives supporting context.
+ Evaluate whether responses are supported by source material.
+ Test questions with missing or insufficient evidence.
+ Identify unsupported claims and grounding failures.
+ Document improvements and reassess answer reliability.
+🔗 Related Projects
+Guided Project
+Independent Project
