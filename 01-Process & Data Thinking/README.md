@@ -35,27 +35,23 @@
 
 ### 01 — Guided Project
 
-**Project:** [Course Project Name]
+**AI Client Intake & Request Routing System**
 
-مشروع عملي أطبّق فيه مفاهيم تحليل العمل وتصميم عملية أتمتة تعتمد على AI.
+- **Problem:** Client requests arrive as free text and are often incomplete or unclear.
+- **Solution:** An AI workflow extracts service, budget and timeline, checks completeness, and routes each request or sends it to human review.
+- **Tools:** Google Forms, Google Sheets, Zapier, AI by Zapier, Gmail
 
-- **Problem:** [المشكلة التي يعالجها المشروع]
-- **Solution:** [وصف مختصر للحل]
-- **Tools:** [الأدوات المستخدمة]
-
-[Explore the Project](./course-project/)
+[Explore the Project](./Course-Project/)
 
 ### 02 — Independent Project
 
-**Project:** [Independent Project Name]
+**Library Borrowing & Reservation Tracker**
 
-مشروع مستقل أطبّق فيه ما تعلمته على مشكلة مختلفة، مع تصميم الحل وتنفيذه وتوثيق النتائج.
+- **Problem:** Handling borrowing, reservation and return requests by hand is slow and inconsistent.
+- **Solution:** Members write requests in natural language, AI extracts the details, fixed rules decide, records and emails update automatically, and problem cases go to the librarian.
+- **Tools:** Google Forms, Google Sheets, Zapier, AI by Zapier, Gmail
 
-- **Problem:** [المشكلة التي يعالجها المشروع]
-- **Solution:** [وصف مختصر للحل]
-- **Tools:** [الأدوات المستخدمة]
-
-[Explore the Project](./independent-project/)
+[Explore the Project](./Independent-Project/)
 
 ---
 
@@ -82,19 +78,19 @@
 
 ## 📈 Capability Progress
 
-- [ ] فهم المشكلة والنتيجة المطلوبة.
-- [ ] تفكيك العمل إلى خطوات واضحة.
-- [ ] تحديد المدخلات والمخرجات.
-- [ ] تصميم قرارات AI وRule-Based Logic.
-- [ ] تحديد الحالات التي تحتاج إلى Human Review.
-- [ ] تنفيذ الحل وتوثيق نتائجه.
+- [x] فهم المشكلة والنتيجة المطلوبة.
+- [x] تفكيك العمل إلى خطوات واضحة.
+- [x] تحديد المدخلات والمخرجات.
+- [x] تصميم قرارات AI وRule-Based Logic.
+- [x] تحديد الحالات التي تحتاج إلى Human Review.
+- [x] تنفيذ الحل وتوثيق نتائجه.
 
 ---
 
 ## 🔗 Related Projects
 
-- [Guided Project](./course-project/)
-- [Independent Project](./independent-project/)
+- [Guided Project](./Course-Project/)
+- [Independent Project](./Independent-Project/)
 
 ---
 
