@@ -35,7 +35,7 @@ My approach: **Understand, Design, Build, Test, Explain, Improve.**
 | U1 | Understand the work (process and data) | [AI Client Intake & Request Routing](./01-Process%20%26%20Data%20Thinking/Course-Project/) | [Library Borrowing & Reservation Tracker](./01-Process%20%26%20Data%20Thinking/Independent-Project/) |
 | U2 | Build the system | [SkillBridge Lite](./02-System%20Thinking/Course-Project/) | [Portfolio website](https://github.com/ZainabMaher/zainab-portfolio-website) |
 | U3 | Prove it works | [TaskBridge](./03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project/) | [Concept Atlas](./03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project/) |
-| U4 | Ground its knowledge | [AI Knowledge Assistant](https://udify.app/chat/qMkPOOzbJdKz8VMC) | In progress |
+| U4 | Ground its knowledge | [AI Knowledge Assistant](https://udify.app/chat/qMkPOOzbJdKz8VMC) | [Concept Atlas](./04-Grounding%20Thinking/Independent-Project/) |
 | U5 | Control its agency | Coming soon | Coming soon |
 | U6 | Connect it to the world | Coming soon | Coming soon |
 | U7 | Make it reliable | Coming soon | Coming soon |
@@ -59,6 +59,7 @@ My approach: **Understand, Design, Build, Test, Explain, Improve.**
 
 ### U4: Ground its knowledge
 - **AI Knowledge Assistant** (guided): an assistant that answers from a defined knowledge source. [Open it](https://udify.app/chat/qMkPOOzbJdKz8VMC)
+- **Concept Atlas** (independent, latest version): a visual thinking app with named relationships between concepts. It does not yet include a Dify knowledge base, see its README. [Live app](https://screenshot-to-spark-5525.lovable.app)
 
 ---
 
