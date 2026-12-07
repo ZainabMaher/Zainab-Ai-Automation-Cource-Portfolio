@@ -42,7 +42,7 @@
 - **Testing Focus:** Whether the planning flow and AI output behave as expected.
 - **Tools:** Lovable, Supabase
 
-[Explore the Project](./Course-Project/)
+[Explore the Project](./Course-Project/) · [Live app](https://pixel-perfect-forge-325.lovable.app)
 
 ### 02 — Independent Project
 
