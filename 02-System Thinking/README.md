@@ -34,29 +34,24 @@
 
 ### 01 — Guided Project
 
-**Project:** [Course Project Name]
+**SkillBridge Lite: AI-Powered Career Fit Assistant**
 
-تطبيق عملي أبني فيه حلًا باستخدام AI App Builder، انطلاقًا من مشكلة ومتطلبات واضحة.
+- **Problem:** Students and early-career professionals have scattered skills and no clear way to see how they fit a specific opportunity.
+- **Target Users:** Students, recent graduates and early-career professionals.
+- **Solution:** An app that compares a professional profile with an opportunity and gives actionable AI feedback.
+- **Tools:** Lovable
 
-- **Problem:** [المشكلة]
-- **Target Users:** [المستخدمون المستهدفون]
-- **Solution:** [الحل]
-- **Tools:** [الأدوات المستخدمة]
-
-[Explore the Project](./course-project/)
+[Explore the Project](./Course-Project/) · [Live demo](https://preview--exact-render-studio-47.lovable.app/)
 
 ### 02 — Independent Project
 
-**Project:** [Independent Project Name]
+**Portfolio website**
 
-تطبيق مستقل أحوّل فيه فكرة إلى تطبيق له مستخدمون ووظائف وتدفق استخدام واضح.
+- **Problem:** I needed one place that shows who I am and my design, animation and automation work.
+- **Solution:** A personal Arabic (right-to-left) portfolio website with my projects, skills and contact details.
+- **Tools:** HTML, CSS
 
-- **Problem:** [المشكلة]
-- **Target Users:** [المستخدمون المستهدفون]
-- **Solution:** [الحل]
-- **Tools:** [الأدوات المستخدمة]
-
-[Explore the Project](./independent-project/)
+[Source code](https://github.com/ZainabMaher/zainab-portfolio-website)
 
 ---
 
@@ -83,20 +78,20 @@
 
 ## 📈 Capability Progress
 
-- [ ] تحديد المشكلة والمستخدمين.
-- [ ] كتابة المتطلبات الأساسية.
-- [ ] تصميم User Flow.
-- [ ] تحديد System Behavior.
-- [ ] تحديد البيانات المطلوبة.
-- [ ] بناء التطبيق باستخدام AI App Builder.
-- [ ] توثيق التطبيق وقرارات التصميم.
+- [x] تحديد المشكلة والمستخدمين.
+- [x] كتابة المتطلبات الأساسية.
+- [x] تصميم User Flow.
+- [x] تحديد System Behavior.
+- [x] تحديد البيانات المطلوبة.
+- [x] بناء التطبيق باستخدام AI App Builder.
+- [x] توثيق التطبيق وقرارات التصميم.
 
 ---
 
 ## 🔗 Related Projects
 
-- [Guided Project](./course-project/)
-- [Independent Project](./independent-project/)
+- [Guided Project](./Course-Project/)
+- [Independent Project](./Independent-Project/)
 
 ---
 
