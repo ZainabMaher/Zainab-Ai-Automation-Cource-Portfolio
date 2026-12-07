@@ -24,7 +24,7 @@ My approach: **Understand, Design, Build, Test, Explain, Improve.**
 |---|---|---|
 | [Library Borrowing & Reservation Tracker](./01-Process%20%26%20Data%20Thinking/Independent-Project/) | Handles book borrowing, reservations and returns from free-text requests, with a librarian review for problem cases | Google Forms, Google Sheets, Zapier, AI by Zapier, Gmail |
 | [Concept Atlas](./03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project/) | A free-form visual workspace to connect ideas, books, people and projects into a map | Lovable, Supabase |
-| [TaskBridge](./03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project/) | Turns unclear work requests into clear plans with tasks and priorities | Lovable, Supabase |
+| [TaskBridge](./03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project/) | Turns unclear work requests into clear plans with tasks and priorities | Lovable, Supabase ([live app](https://pixel-perfect-forge-325.lovable.app)) |
 
 ---
 
@@ -54,7 +54,7 @@ My approach: **Understand, Design, Build, Test, Explain, Improve.**
 - **Portfolio website** (independent): my personal Arabic (right-to-left) portfolio site. [Source code](https://github.com/ZainabMaher/zainab-portfolio-website)
 
 ### U3: Prove it works
-- **TaskBridge** (guided): a work-planning web app that turns unclear requests and goals into tasks, priorities and progress tracking.
+- **TaskBridge** (guided): a work-planning web app that turns unclear requests and goals into tasks, priorities and progress tracking. [Live app](https://pixel-perfect-forge-325.lovable.app)
 - **Concept Atlas** (independent): an interactive workspace for free-form idea maps, without the hierarchy of a normal mind map. [Live app](https://visual-style-snapshot.lovable.app)
 
 ### U4: Ground its knowledge
