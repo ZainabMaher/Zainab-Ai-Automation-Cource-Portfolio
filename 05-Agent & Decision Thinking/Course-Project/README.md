@@ -195,15 +195,33 @@ All tests ran on the published workflow through the real Telegram bot.
 
 ## 🖼️ Screenshots
 
-| Screenshot | Shows |
-|---|---|
-| `Screenshots/telegram-01-request-350k.jpg` | Live test: customer asks for a villa, budget 350,000$; agent replies in Arabic and maps the budget to "200,000 to <400,000" |
-| `Screenshots/telegram-02-details-summary.jpg` | Agent collects the details and shows a summary (test data) |
-| `Screenshots/telegram-03-budget-450k.jpg` | Customer changes the budget to 450,000$; agent maps it to "400,000 to <700,000" |
-| `Screenshots/telegram-04-confirm-saved.jpg` | Customer confirms; agent saves and says so |
-| `Screenshots/sheet-row.png` | The saved row in the Leads sheet: exactly one row, all 9 columns |
-| `Screenshots/workflow.png` | The full n8n workflow (published) |
-| `Screenshots/execution-log.png` | n8n executions: the full live run succeeded (execution ID #11) |
+**Live test: customer asks for a villa, budget 350,000$ → mapped to "200,000 to <400,000"**
+
+<img width="640" alt="Telegram test: villa request with 350k budget" src="Screenshots/telegram-01-request-350k.jpg" />
+
+**Agent collects the details and shows a summary (test data)**
+
+<img width="640" alt="Telegram test: details and summary" src="Screenshots/telegram-02-details-summary.jpg" />
+
+**Customer changes the budget to 450,000$ → mapped to "400,000 to <700,000"**
+
+<img width="640" alt="Telegram test: budget changed to 450k" src="Screenshots/telegram-03-budget-450k.jpg" />
+
+**Customer confirms; agent saves and says so**
+
+<img width="640" alt="Telegram test: confirmation and save" src="Screenshots/telegram-04-confirm-saved.jpg" />
+
+**The saved row in the Leads sheet: exactly one row, all 9 columns**
+
+<img width="1000" alt="Saved lead row in Google Sheets" src="Screenshots/sheet-row.png" />
+
+**The full n8n workflow (published)**
+
+<img width="1000" alt="n8n workflow canvas" src="Screenshots/workflow.png" />
+
+**n8n executions: the full live run succeeded (execution ID #11)**
+
+<img width="1000" alt="n8n execution log" src="Screenshots/execution-log.png" />
 
 The workflow export is in `workflow.json` (credential IDs removed; credential names kept).
 
