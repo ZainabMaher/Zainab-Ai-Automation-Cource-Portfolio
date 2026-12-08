@@ -159,7 +159,7 @@ All tests ran on the published workflow through the real Telegram bot.
 | 03 | Change budget to 450,000$ mid-conversation | Mapped to "400,000 to <700,000" | ✅ PASS (live, on the published workflow) |
 | 04 | Save before confirmation | Nothing is written to the sheet | ✅ PASS (no rows written before confirmation) |
 | 05 | Full lead → summary → explicit confirm → save | One row appended with all 9 columns | ✅ PASS (verified in the sheet: exactly one row, no duplicates) |
-| 06 | Failed save is reported honestly | Agent says the save failed | ⬜ NOT TESTED YET |
+| 06 | Failed save is reported honestly | Agent says the save failed | ✅ PASS |
 
 > Failed first attempt kept on purpose: with an open budget instruction, the model invented a "300,000 – 500,000" band. Fixing the system prompt to list the exact 5 bands solved it.
 
